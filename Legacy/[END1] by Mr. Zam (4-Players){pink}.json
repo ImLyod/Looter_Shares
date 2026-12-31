@@ -1,0 +1,197 @@
+{
+  "Title": "Endless 1 (4acc only)",
+  "Customizer": 1,
+  "GameSpeed": 1,
+  "NightShift": false,
+  "Game": {
+    "Game": 1,
+    "Night": 1,
+    "Difficulty": 0,
+    "Revamp": false,
+    "RevampDifficulty": 0,
+    "HellMode": false,
+    "Modifiers": 0
+  },
+  "Endless": {
+    "Enabled": true,
+    "Game": 0,
+    "Modifiers": -1
+  },
+  "Rituals": {
+    "ZoomOut": true,
+    "LookDown": true,
+    "Advance": {
+      "Enabled": false,
+      "X": -99,
+      "Y": -99,
+      "Hex": 0
+    }
+  },
+  "Settings": {
+    "PrePlace": false,
+    "WindowsRequired": 1,
+    "RemoveAll": false,
+    "RemoveTimer": 1
+  },
+  "RPE": null,
+  "PVP": null,
+  "NightShiftAdvance": null,
+  "Pre_Data": [],
+  "Unit_Data": [
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "CAM:A",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "CAM:L:90:F2",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:W:1500",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 583,
+      "Y": 176,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:WD:2000",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:SD:1000",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 596,
+      "Y": 449,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:S:1000",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:SA:1500",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:S:1000",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 718,
+      "Y": 513,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 780,
+      "Y": 403,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:WD:1500",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 433,
+      "Y": 73,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 132,
+      "Y": 240,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 51,
+      "Target": 0
+    },
+    {
+      "X": 379,
+      "Y": 386,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 51,
+      "Target": 0
+    },
+    {
+      "X": 838,
+      "Y": 408,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 51,
+      "Target": 0
+    }
+  ],
+  "AlignReference": "202212202303303303212213212212212212212212212212111111212212111211212212212212212112112111111111111111111111111111010010010010010010010010010010010010010110110111111111111111111111111212212212212212212212212212202202202202202202303303203202212212111111111111111111111111111111111111111111111111111111111111111111111202212202212212212212212202202202202202202202212212212212212212313313222222222222222222222222222222222212222222121221121121121121121121121121021021020021020121121020020020020020020021021121121120121121121121221222222222213313313313404405414414414414404414414404404404404505314zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz721623563346354434445553621222222212212212212212525525525524525525525625625525525525525524424434zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz424424525525525525626616616716717717717717717817808808808808909808808808808808808808808717zzzzzzzzzzzzzzzzzzzzzzzzzzzb7827f15e17d1691a913a15b07e16b2b20f14d0zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz22c18a16807f16f07d76865c73a957935525525928429428428428428429429519429429428428428428428428328zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz32842842952951951951961961961971a71a80a80a80a80a80a80a80a80a80a80a90a90bc0ab0ac1ab2ab2b93ba3b92ba2a91aa2a929919819c4a84a23f15czzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz7a39f06c28f149469449457653862972952972963b64a64955a17a14a04c13c04c469a2azzzzzzzzzzzzzzzzzz327327328328327327644544337337337337zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz337327328428428zzzzzzzzzzzz61970970970970a70a80a80a80a90a80a93ba3b66e63c34e26f34e35e27e16d23fzzzzzz18c24czzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz4a24d16f06d255751851841841841872863844925a04bzzzzzzzzzzzzzzzzzzzzzzzz226218227136136zzzzzzzzz880zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz327318418418zzzzzzzzzzzz609zzzzzzzzzzzzzzzzzzzzzzzz31f07f25f17d35d3ae83c71czzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz317317317317327227227336448zzzzzzzzzzzzzzzzzzzzzzzzzzz417040041zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz525626e50f24zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz32dbbf809zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz334233233zzzzzzzzzzzzzzzzzz",
+  "Share": {
+    "Author": "r3b",
+    "Notes": "Any of the 3 good enchants probably work on this team. If not, then you gotta roll/buy units with PNM.\nTested/working starters: PWF and Endo 02, both with PNM.\nPuppeteer is hard to replace, but Withered Freddy or Bonnie might work. I've already tested with Shadow Freddy and he got to 145.\nWithered Bonnie can be replaced with Plane Boy if you remove the last placement in Editor. Haven't tested with Withered Freddy.",
+    "URL": "https://discord.com/channels/1286211974908215306/1584630482878857366",
+    "Player_1": {
+      "Unit": [
+        "Pirate Withered Foxy",
+        "Marionette's Puppeteer",
+        "Withered Bonnie",
+        "",
+        "",
+        ""
+      ]
+    },
+    "Player_2": null,
+    "Player_3": null,
+    "Player_4": null
+  }
+}
