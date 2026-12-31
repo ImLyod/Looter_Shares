@@ -1,0 +1,141 @@
+{
+  "Title": "R3Bs_2-5_easy_eventMacro",
+  "Customizer": 1,
+  "GameSpeed": 1,
+  "NightShift": false,
+  "Game": {
+    "Game": 2,
+    "Night": 5,
+    "Difficulty": 0,
+    "Revamp": false,
+    "RevampDifficulty": 0,
+    "HellMode": false,
+    "Modifiers": 0
+  },
+  "Endless": {
+    "Enabled": false,
+    "Game": 0,
+    "Modifiers": -1
+  },
+  "Rituals": {
+    "ZoomOut": true,
+    "LookDown": true,
+    "Advance": {
+      "Enabled": false,
+      "X": -99,
+      "Y": -99,
+      "Hex": 0
+    }
+  },
+  "Settings": {
+    "PrePlace": false,
+    "WindowsRequired": 1,
+    "RemoveAll": false,
+    "RemoveTimer": 1
+  },
+  "RPE": null,
+  "PVP": null,
+  "NightShiftAdvance": null,
+  "Pre_Data": [],
+  "Unit_Data": [
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "CAM:A",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:W:1000",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 474,
+      "Y": 258,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 53,
+      "Target": 0
+    },
+    {
+      "X": 498,
+      "Y": 209,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 53,
+      "Target": 0
+    },
+    {
+      "X": 455,
+      "Y": 253,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 52,
+      "Target": 0
+    },
+    {
+      "X": 477,
+      "Y": 210,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 53,
+      "Target": 0
+    },
+    {
+      "X": 439,
+      "Y": 242,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 53,
+      "Target": 0
+    },
+    {
+      "X": 468,
+      "Y": 278,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 453,
+      "Y": 274,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 454,
+      "Y": 288,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 50,
+      "Target": 0
+    }
+  ],
+  "AlignReference": "a44a43b34b34a3483662842a31b21c11d11e10e10f10f10f10f10f10e10f00f00f00f00f00f00f00f00f10f10e11e21d21d21c32c42b42a52a52a52a52a52a52a42a42b32c31c11e10f00f00f00f00f00f00f00f00f00f00f10f10f10e10e10e11e21d21d20f22c32a32a629827936b34a54a45a27b34a35936b35b35b35736737a35a347468546822b21d10f00e03a26748728728728728735742c20e01e12c11b2493773a72b63d52e42f33e33e33e33d33a456b87a8ab2ab0a4a94b85e79c4aa29f18e08e08e18e08e07d07d07d07e18e28e28e28e28e28e28e28e28e28e28e28e28e28e28e28e28e28e38e28e28e38e28e28e28e28e28e28e18e08e29b19c18e18e28e28e18e28e28e38e49c59b6aa6aa6a96a86b648a35750451670352546969a7997a97a9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz6f3eb3db3fa3fb3fb3eb4bb49c44c74b86a87b68b58c35b746c36c25b25c3a426810d13c05c05c05c05c05c05c05c14czzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz56c46c36c36b56c56c55c56c56c56c56b56b56c56b67a7b77f48c58b669859969647a55a70881354a56c56c46czzzzzzzzzzzzzzzzzzzzzzzzzzz896aa4cb2ec1fc0cb399667937a3f64e53c6895zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz6798a69969a69a579856a56b66a77978888877940f20f20f31d21f31f30f41f41f30f20f20f11f10f00f00f00f00fzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz00f10f20f20f10f20f41f41f41f51e30f31f31f41f41f41f41f34d25d26c36802e13d17a6b016c45622e41f41f41f40f40f41f41f41f31e21e28b57613e16czzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz53e3ae38a4b821f21f41e51e41e41e41f31f969f95db5ea5a8753d31f31f21e21f41f41fzzzzzzzzzzzzzzzzzz719719719719719719719719719719419219zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz119119118118118zzzzzzzzzzzz00a01901901a11931a519619619228528a40619719719538547825428519519619zzzzzz31a31azzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz22941a41a40a409409628f62f72c45818719819719619zzzzzzzzzzzzzzzzzzzzzzzz407507616616616zzzzzzzzz706zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz924d50a42225zzzzzzzzzzzz607zzzzzzzzzzzzzzzzzzzzzzzz607607607707617617717816zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz007007107207335307307507607zzzzzzzzzzzzzzzzzzzzzzzzzzz04a13a13azzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzfb0778a1db0fzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz45a44a54azzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz03b13b188zzzzzzzzzzzzzzzzzz",
+  "Share": {
+    "Author": "r3b",
+    "Notes": "1 player macro\nI'd say keep the enchants in the photo, not sure how well it'd do with different enchants\nPWF can NOT replace endo, or I don't think he can since he doesn't have 4 placements",
+    "URL": "https://discord.com/channels/1286211974908215306/1585389921869234286",
+    "Player_1": {
+      "Unit": [
+        "",
+        "Withered Foxy",
+        "",
+        "Endo",
+        "Endo 02",
+        ""
+      ]
+    },
+    "Player_2": null,
+    "Player_3": null,
+    "Player_4": null
+  }
+}
