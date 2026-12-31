@@ -1,0 +1,133 @@
+{
+  "Title": "1-5 christmas",
+  "Customizer": 1,
+  "GameSpeed": 1,
+  "NightShift": false,
+  "Game": {
+    "Game": 1,
+    "Night": 5,
+    "Difficulty": 0,
+    "Revamp": false,
+    "RevampDifficulty": 0,
+    "HellMode": false,
+    "Modifiers": 0
+  },
+  "Endless": {
+    "Enabled": false,
+    "Game": 0,
+    "Modifiers": -1
+  },
+  "Rituals": {
+    "ZoomOut": true,
+    "LookDown": true,
+    "Advance": {
+      "Enabled": false,
+      "X": -99,
+      "Y": -99,
+      "Hex": 0
+    }
+  },
+  "Settings": {
+    "PrePlace": false,
+    "WindowsRequired": 1,
+    "RemoveAll": false,
+    "RemoveTimer": 1
+  },
+  "RPE": null,
+  "PVP": null,
+  "NightShiftAdvance": null,
+  "Pre_Data": [],
+  "Unit_Data": [
+    {
+      "X": 614,
+      "Y": 245,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 633,
+      "Y": 255,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 658,
+      "Y": 258,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 646,
+      "Y": 276,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 607,
+      "Y": 255,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 621,
+      "Y": 265,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 588,
+      "Y": 226,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 636,
+      "Y": 222,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 51,
+      "Target": 0
+    },
+    {
+      "X": 588,
+      "Y": 226,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 50,
+      "Target": 0
+    }
+  ],
+  "AlignReference": "995e56e56e56d66b857b42e24c36b48a4a95b85c75c66b25b05a26d35b22c35b30c46a5ca5cd59e67e56e56e66e56e56e57e57e56e56e66e66e66e65d65d65d65e66e66d66d67c58a58a5a95a95b94b95bb59c58c58d57d58d58d57d57e67e66e66e66c57e66f65f65f66f66f56f56e66e66d66c66b76c67d67e57e57e57e57e56e665c35c35c3a85b75b85a85a85a85a85a869956b45b4c76e57e57e57e57b856b46b4995a85985995995a85b76d662e30f20f2fb7fb6fb6fb6fb6fb6eb7cd6ca8eb6fb6fb6fb6ab88a9777515704922815804613407646bd0cd0eb7fb6fb6fb6fb6fb6eb6db7eb7eb7eb7db7ca8bb7cb7bb7bb8aa89a98a97ab59c29d09d19d28d39a59767b36f59e6ad79b89a79b69c59c49c49c49c59c59c79baa9ba8eb7eb7db7db7eb7bc7zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzfb7db79d65ca4c82e75e7ac7eb7eb7eb6cc6bd69e68f5bd6ff1ff1ff1de2ff1ff1ee2ee2ee2ee2ce3ce3ef2ef1de2ee3zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz8d74ba2bb1bb0bb0ba2b819b2984a440f2992c71bb1bb1ca2d81d90ba0ca0d91e82f71ca2ca3ca8d7ce3bd58c8zzzzzzzzzzzzzzzzzzzzzzzzzzzad64d82ca4e72bb4bb7c99c7bd5ce4de3be4ae4zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz7d73c93c94d89d6be4de2ee2ef2ff1ff1ef1ff0c82c72f70e71b55c64f71f719665874e45f25a57856c3ab1f70f80zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzze7132c11d11d01d01d01d01d44954844933933b22c11d11e11d33b64978564a749a579567757d077656844ad6393941e31f21f38923d36a62bc55c64d63c55zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzc63f70b5662a31d20f7e367842d749b64d8196674952c73a848c55e72f71f70d71c63e71zzzzzzzzzzzzzzzzzzb59af0979f76f76cc567a9894e95d865bc68zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz84b00f10f00f00fzzzzzzzzzzzzd68a4ba3ac59a5a01e00f10f42da4ba4ba4aa4aa4ab5ac59b5aa4ba4ba4bb4a62dzzzzzz12f13ezzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz87a25e3ab3ab5e939c13f37c3ab22f50f83c83ca4ad68zzzzzzzzzzzzzzzzzzzzzzzz6aa8c7ac5ee2fe0zzzzzzzzzae3zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz18d08d08d18dzzzzzzzzzzzz208zzzzzzzzzzzzzzzzzzzzzzzzbc6bc6cd4dd2dd3cc4ac69a9zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz7b9af38e627f38e59c49c38e8aazzzzzzzzzzzzzzzzzzzzzzzzzzz21e32cfa0zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz12c02e33c41fzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz95862c42czzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzd8320f20fzzzzzzzzzzzzzzzzzz",
+  "Share": {
+    "Author": "for da guys",
+    "Notes": "pnm is a must on endo 02. withered or pnm works on wf \nshould work 2 accounts",
+    "URL": "https://discord.com/channels/1286211974908215306/1586193267106512967",
+    "Player_1": {
+      "Unit": [
+        "Endo 02",
+        "Withered Foxy",
+        "Endo",
+        "",
+        "",
+        ""
+      ]
+    },
+    "Player_2": null,
+    "Player_3": null,
+    "Player_4": null
+  }
+}
