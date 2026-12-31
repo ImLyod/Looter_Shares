@@ -1,0 +1,109 @@
+{
+  "Title": "R3Bs_1-1_easy_eventMacro",
+  "Customizer": 1,
+  "GameSpeed": 1,
+  "NightShift": false,
+  "Game": {
+    "Game": 1,
+    "Night": 1,
+    "Difficulty": 0,
+    "Revamp": false,
+    "RevampDifficulty": 0,
+    "HellMode": false,
+    "Modifiers": 0
+  },
+  "Endless": {
+    "Enabled": false,
+    "Game": 0,
+    "Modifiers": -1
+  },
+  "Rituals": {
+    "ZoomOut": true,
+    "LookDown": true,
+    "Advance": {
+      "Enabled": false,
+      "X": -99,
+      "Y": -99,
+      "Hex": 0
+    }
+  },
+  "Settings": {
+    "PrePlace": false,
+    "WindowsRequired": 1,
+    "RemoveAll": false,
+    "RemoveTimer": 1
+  },
+  "RPE": null,
+  "PVP": null,
+  "NightShiftAdvance": null,
+  "Pre_Data": [],
+  "Unit_Data": [
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "CAM:A",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:W:750",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 471,
+      "Y": 271,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 53,
+      "Target": 0
+    },
+    {
+      "X": 490,
+      "Y": 267,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 53,
+      "Target": 0
+    },
+    {
+      "X": 477,
+      "Y": 255,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 486,
+      "Y": 279,
+      "Window": 1,
+      "Upgrade": "Y",
+      "Key": 52,
+      "Target": 0
+    }
+  ],
+  "AlignReference": "93783893793773865786376365662a72a62a62a62a62a51b00e00f20f20f30e30e40e41d53a646844952961943925a16a05a24943962960960961764748929a38b37c36c36d35d45d45e45d35b36b55b46c35d45d44e43f43e43d44d44946647666975a65c64c636c24f14f18a2b73b83a83a83983a839839939939759659839578668a3893a83b73a84974a83a83a83a838a38a38a3893d45d45d35c36c36c36c37b37b37b37b37c36c36d45d44d45c45b37937759759859a67a67b76c84d93c92d93c84b75a66a6796896895895885975965954a53b859b75d92ea1eb1fb0fb0ea1b84ba3895478469669859958749858a76b75b75b85c84a67a67c84d93e92ea1fa1fa0fa0fa0ea0e92c84c84b75b66b75b75d93ea1fa0fb0fb0ea1e92fb0fa0eb1fa1fa1fa1zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz85955d31e32e32e10f01f01e02e24d12d14c659a76b76967ab8bb7cb7cb6bb7bb7cb6cb6dc5db5db5db5db5cb6ab89b7zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz9b88aa9b9bb7cb6db5ec4ec4ec3ec3cb5ec4dc4cb5cb6bb6cb6db5dc5ec4ec4ec4ec4ec4db69a6538620670404zzzzzzzzzzzzzzzzzzzzzzzzzzzdc4ec4dc5ab8bb7cb6ab89a98aaab7ec3fc3ab8zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz5bc29f19f0be2f46d63ab4ba4ac7aabb8ab89aabc6cd4de2dd38b958d38e49c5aa8c66a959a49b39c38d38d38d28ezzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz7aa69b69c69c7aa9b8cd4de2ee2ee1fe1de2ee1ee1ee1ac64c95d85c83ba2d94e84e89c6cf2ee3ee1ff0dd2aa2703910995bd4cd3de2dd38a99c69e47d58e6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz27f17e07e07e07e07e07e07e39cbd5ac6ac5bc5bc5bc5ee2ff0ff0ee1cd4cd4cd4cd5bc6zzzzzzzzzzzzzzzzzz11e12d02d02c13b13b12b02c02d02d02d12dzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzc54b55a4783a72czzzzzzzzzzzze62d42b01d62d53e6195635a26a45913c8568656764f0549f60f60e61e61839369zzzzzz559568zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz01f11f11e11e11e11f32d839e61e61b55848947a47948zzzzzzzzzzzzzzzzzzzzzzzz11e13b5858a37a3zzzzzzzzz02dzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzb7585831d10fzzzzzzzzzzzz64azzzzzzzzzzzzzzzzzzzzzzzzfb0fb0ca2ca3bb3ea1fb0fb0zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz20f41d968859a76a85976767758zzzzzzzzzzzzzzzzzzzzzzzzzzz7a3ea1fb0zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz21c01e23d40fzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzea2ea1fa1zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz63bb76ea2zzzzzzzzzzzzzzzzzz",
+  "Share": {
+    "Author": "r3b",
+    "Notes": "Endo02 can be replaced by Pirate Withered Foxy.\nMade for 1 account.",
+    "URL": "https://discord.com/channels/1286211974908215306/1585375641237200896",
+    "Player_1": {
+      "Unit": [
+        "",
+        "Withered Foxy",
+        "",
+        "Endo",
+        "Endo 02 or PWF",
+        ""
+      ]
+    },
+    "Player_2": null,
+    "Player_3": null,
+    "Player_4": null
+  }
+}
