@@ -1,0 +1,139 @@
+{
+  "Title": "1-1 hollows easy macro",
+  "Customizer": 1,
+  "GameSpeed": 1,
+  "NightShift": false,
+  "Game": {
+    "Game": 1,
+    "Night": 1,
+    "Difficulty": 0,
+    "HellMode": false,
+    "Modifiers": 0
+  },
+  "Endless": {
+    "Enabled": false,
+    "Game": 0,
+    "Modifiers": -1
+  },
+  "Rituals": {
+    "ZoomOut": true,
+    "LookDown": true,
+    "Advance": {
+      "Enabled": false,
+      "X": -99,
+      "Y": -99,
+      "Hex": 0
+    }
+  },
+  "Settings": {
+    "PrePlace": false,
+    "WindowsRequired": 1,
+    "RemoveAll": false,
+    "RemoveTimer": 1
+  },
+  "RPE": null,
+  "PVP": null,
+  "NightShiftAdvance": null,
+  "Pre_Data": [],
+  "Unit_Data": [
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "CAM:A",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 0,
+      "Y": 0,
+      "Window": 1,
+      "Upgrade": "MOVE:W:4250",
+      "Key": 0,
+      "Target": 0
+    },
+    {
+      "X": 725,
+      "Y": 456,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 527,
+      "Y": 237,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 644,
+      "Y": 371,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 580,
+      "Y": 302,
+      "Window": 1,
+      "Upgrade": "N",
+      "Key": 51,
+      "Target": 0
+    },
+    {
+      "X": 644,
+      "Y": 371,
+      "Window": 1,
+      "Upgrade": "T:10",
+      "Key": 50,
+      "Target": 0
+    },
+    {
+      "X": 527,
+      "Y": 237,
+      "Window": 1,
+      "Upgrade": "T:10",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 725,
+      "Y": 456,
+      "Window": 1,
+      "Upgrade": "T:10",
+      "Key": 49,
+      "Target": 0
+    },
+    {
+      "X": 580,
+      "Y": 302,
+      "Window": 1,
+      "Upgrade": "T:30",
+      "Key": 51,
+      "Target": 0
+    }
+  ],
+  "AlignReference": "000000000000000000000000000000000000000000000000000000000000000000000100100100100100100100000100100100100100100100100100100100100100210110110110110110110110110110110110110110210210210210210310210310310310310310310310310310310310310310310210210210210210210210210210210210210210210210110110100100100100100100100000000000100100100100100100100000000000000000000000001001001001001001000001001000000000000001001001001001001001001001101101100110100100100100110110100100100110210210210210210110110110110210210210210210210210210210210210310310310310410420420420420410410520520510520520510520620510520zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz111101101101101101101101001001001001001001001001e4fb6d2c81c80c80c80c80c80c80c80c81c80c80c80c81e7zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz1c82c81c82c83c81c81c81c81c82c82c82c82c82c82c82c83c83c83c83d83d83d83d83d83d84d84d84d82d8f00zzzzzzzzzzzzzzzzzzzzzzzzzzz3d83c83c83c83c83d83c83c83f63f63f63f63e7zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz1c81c81c81c81c81c81c80c80c82c8a7dd5ed4f2961960960960960961961962a53a55a53c54e35e36e35b55a65a6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz2a42962968a54a53969a51961961962961961961961961962962a62a63a63a63a64a64a64a64a65a65a65a65a65a65a65a65a65d44f34e35d45b55a65a65a6zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz3b46f04d26f03d34d24d23c42b54a58b55a52a54a56b54b52a52a62a6196488f0fa4b3a6zzzzzzzzzzzzzzzzzz64db4ca4d79a9e64b963e63e63e63e63e63ezzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz44e85d34d84d84dzzzzzzzzzzzz22fb0b62d02f02f13f13f13f23f23f33f33f43f43e53e53e63e73e73e84e84e84ezzzzzz84e7d8zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz7f05c48b4879d3af6b95d84dc3da3d84da4d34e23f43fzzzzzzzzzzzzzzzzzzzzzzzz26a5767f06a4039zzzzzzzzz349zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzf67647348148zzzzzzzzzzzz106zzzzzzzzzzzzzzzzzzzzzzzz249248249349449549649748zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz857647666656357059969a1f54fzzzzzzzzzzzzzzzzzzzzzzzzzzz43dafffa5zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz402110811f01zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz421521620zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz3833c50a6zzzzzzzzzzzzzzzzzz",
+  "Share": {
+    "Author": "HollowSlime",
+    "Notes": "must have puppets nightmare on freddy(range 3 works but isnt as consistent) and then range on the other units or pnm or whatever else\n\nChica can be swapped to pirate foxy if you have it or someone of equal or similar value",
+    "URL": "https://discord.com/channels/1286211974908215306/1583494733022502912",
+    "Player_1": {
+      "Unit": [
+        "Freddy",
+        "Chica",
+        "Withered Foxy",
+        "",
+        "",
+        ""
+      ]
+    },
+    "Player_2": null,
+    "Player_3": null,
+    "Player_4": null
+  }
+}
